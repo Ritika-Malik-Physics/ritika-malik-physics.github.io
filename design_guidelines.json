@@ -1,0 +1,40 @@
+{
+  "typography": {
+    "headline_font": "Space Grotesk, sans-serif",
+    "body_font": "Inter, sans-serif",
+    "mono_font": "JetBrains Mono, monospace"
+  },
+  "colors": {
+    "primary": "#00f0ff",
+    "secondary": "#7000ff",
+    "background": "#050811",
+    "surface": "#0c1326",
+    "text": "#f8fafc",
+    "muted": "#94a3b8"
+  },
+  "visual_enhancers": {
+    "glassmorphism": "backdrop-blur-xl bg-slate-900/70 border border-white/15",
+    "glow": "drop-shadow-[0_0_15px_rgba(0,240,255,0.4)]",
+    "grid_pattern": "bg-[radial-gradient(#1e293b_1px,transparent_1px)] [background-size:24px_24px]"
+  },
+  "component_path": "/app/frontend/src/components/",
+  "instructions_to_main_agent": "Build an award-winning postdoc computational imaging research portfolio webpage with editorial & academic whitespace, kinetic hero with masked line-by-line reveal, deliberate real product photography treatment, aligned bento grid, distinctive product name ('LUMEN.AI / Lab for Computational Optics & Inverse Problems'), original SVG mark, slow editorial marquee, framer-motion scroll reveals, lenis smooth scrolling effect simulation, interactive 3D scientific visual simulation, publications explorer, talks/news ticker, project case studies with visual data toggles, CV download modal & view, and fully functional contact form with academic verification tags and testids on all interactive elements.",
+  "image_urls": [
+    {
+      "category": "Hero & Research Feature",
+      "url": "https://images.unsplash.com/photo-1672487914911-ceef7e144255?q=85&fm=jpg&crop=entropy&cs=srgb"
+    },
+    {
+      "category": "Microscopy & Optics",
+      "url": "https://images.unsplash.com/photo-1572884267966-02340ebc90ac?q=85&fm=jpg&crop=entropy&cs=srgb"
+    },
+    {
+      "category": "Neural Network Wave",
+      "url": "https://images.unsplash.com/photo-1758073519996-6d3c63b4922c?q=85&fm=jpg&crop=entropy&cs=srgb"
+    },
+    {
+      "category": "Scientific Computing",
+      "url": "https://images.unsplash.com/photo-1644088379091-d574269d422f?q=85&fm=jpg&crop=entropy&cs=srgb"
+    }
+  ]
+}
