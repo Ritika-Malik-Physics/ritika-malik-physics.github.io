@@ -144,15 +144,14 @@ export default function App() {
           </span>
 
           <a
-           href="/ritika_b1_CV.pdf"
+            href="https://drive.google.com/file/d/1krFtieHLbY6oGCps4-RKEaCnzwU_oRUR/view?usp=drive_link"
             target="_blank"
             rel="noreferrer"
             data-testid="cv-download-link"
           >
-            <Download size={15} />
+           <Download size={15} />
             View full CV
-          </a>
-
+            </a>
           <a
             href="https://ritikamalikbadhai.wixsite.com/website-2"
             target="_blank"
