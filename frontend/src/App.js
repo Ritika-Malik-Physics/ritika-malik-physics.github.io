@@ -144,7 +144,7 @@ export default function App() {
           </span>
 
           <a
-            href="https://customer-assets-7cd3h4nn.emergentagent.net/job_computational-vision--9bvgwaq6/artifacts/151a01bed7c9a224_cv_ritika_malik-3.pdf"
+           href="/ritika_b1_CV.pdf"
             target="_blank"
             rel="noreferrer"
             data-testid="cv-download-link"
