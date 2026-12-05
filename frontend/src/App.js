@@ -144,7 +144,7 @@ export default function App() {
           </span>
 
           <a
-            href="https://drive.google.com/file/d/1krFtieHLbY6oGCps4-RKEaCnzwU_oRUR/view?usp=drive_link"
+            href="https://drive.google.com/file/d/1-VkxMxOIzisWmuhEmfm1ULd6ALw_tQf0/view?usp=drive_link"
             target="_blank"
             rel="noreferrer"
             data-testid="cv-download-link"
